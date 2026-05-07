@@ -1,0 +1,168 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+     font-family: "DM Serif Display", serif;
+      font-weight: 400;
+cursor: pointer;
+}
+
+header {
+    height: 80px;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 100%;
+    width: 80%;
+    padding-top: 30px;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sec-bg {
+    background-image: url(./Bitmap.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+
+}
+
+.img-pos {
+    position: absolute;
+    left: 0px;
+    top: 450px;
+}
+
+.img-pos2 {
+    position: absolute;
+    right: 200px;
+    top: 150px;
+}
+
+.father-sec {
+    display: flex;
+    align-items: center;
+
+}
+.bola-sec{
+   width: 400px;
+   height: 300px;
+   color: white;
+   display: flex;
+   align-items: start;
+   flex-direction: column;
+   gap: 25px;
+   justify-content: center;
+   padding-top: 140px;
+}
+.bolabek{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-top: 300px;
+
+}
+.bolajon{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 20px;
+}
+.bg-dv{
+    margin-top: 250px;
+    background-image: url(./Group\ 6\ Copy.png);
+    background-repeat: no-repeat;
+   
+     height: 200px;
+}
+h2{
+    position: absolute;
+    bottom: -240px;
+    font-size: 52px;
+}
+h1{
+    font-size: 52px;
+transition: 2s;
+}
+h1:hover{
+    color: black;
+    transition: 2s;
+    
+}
+@keyframes h1{
+      0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+h3{
+    font-size: 52px;
+    color: white;
+}
+.div-father{
+    display: flex;
+    align-items: center;
+   gap: 400px;
+   padding-left: 30px;
+    padding-top: 40px;
+}
+a{
+    color: #837D88;
+}
+.header-btn{
+    background-color: transparent;
+    border: 1px solid black;
+    color: #837D88 ;
+    padding: 10px;
+}
+.uuu-btn{
+        background-color: transparent;
+    border: 1px solid white;
+    color: #FFFFFF;
+    padding: 10px;
+
+}
+strong{
+    font-size: 28px;
+    color: #2C2830;
+}
+.pp{
+    color: #837D88;
+}
+.logo-father{
+ display: flex;
+ justify-content: space-between;
+width: 100%;
+
+}
+.lastest{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ line-height: 30px;
+ margin-bottom: 100px;
+}
+.footer-father{
+    background-color: #FAFAFA;
+    padding: 50px;
+}
